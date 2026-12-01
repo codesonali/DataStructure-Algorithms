@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0069-sqrtx) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1201-ugly-number-iii](https://github.com/codesonali/DataStructure-Algorithms/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/codesonali/DataStructure-Algorithms/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/codesonali/DataStructure-Algorithms/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/codesonali/DataStructure-Algorithms/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -204,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0349-intersection-of-two-arrays) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/codesonali/DataStructure-Algorithms/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1201-ugly-number-iii](https://github.com/codesonali/DataStructure-Algorithms/tree/master/1201-ugly-number-iii) |
 ## Stack
 |  |
 | ------- |
@@ -308,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/codesonali/DataStructure-Algorithms/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/codesonali/DataStructure-Algorithms/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Bit Manipulation
 |  |
@@ -318,4 +321,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0043-multiply-strings) |
 | [3360-stone-removal-game](https://github.com/codesonali/DataStructure-Algorithms/tree/master/3360-stone-removal-game) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/codesonali/DataStructure-Algorithms/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/codesonali/DataStructure-Algorithms/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/codesonali/DataStructure-Algorithms/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/codesonali/DataStructure-Algorithms/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/codesonali/DataStructure-Algorithms/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
