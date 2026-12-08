@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0217-contains-duplicate) |
 | [0228-summary-ranges](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0228-summary-ranges) |
 | [0229-majority-element-ii](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0229-majority-element-ii) |
+| [0303-range-sum-query-immutable](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0303-range-sum-query-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0349-intersection-of-two-arrays) |
 | [0435-non-overlapping-intervals](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0435-non-overlapping-intervals) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -254,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0173-binary-search-tree-iterator) |
+| [0303-range-sum-query-immutable](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0303-range-sum-query-immutable) |
 ## Iterator
 |  |
 | ------- |
@@ -318,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0303-range-sum-query-immutable) |
 | [3904-smallest-stable-index-ii](https://github.com/codesonali/DataStructure-Algorithms/tree/master/3904-smallest-stable-index-ii) |
 ## Bracket Sequences
 |  |
