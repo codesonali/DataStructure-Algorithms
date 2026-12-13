@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0100-same-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0110-balanced-binary-tree](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0110-balanced-binary-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0144-binary-tree-preorder-traversal](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0144-binary-tree-preorder-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0173-binary-search-tree-iterator) |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0100-same-tree) |
+| [0110-balanced-binary-tree](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0110-balanced-binary-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0144-binary-tree-preorder-traversal](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0144-binary-tree-preorder-traversal) |
 | [0200-number-of-islands](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0200-number-of-islands) |
@@ -192,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0100-same-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0110-balanced-binary-tree](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0110-balanced-binary-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0144-binary-tree-preorder-traversal](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0144-binary-tree-preorder-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0173-binary-search-tree-iterator) |
