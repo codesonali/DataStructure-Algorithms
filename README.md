@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0058-length-of-last-word) |
+| [0065-valid-number](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0065-valid-number) |
 | [0072-edit-distance](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0072-edit-distance) |
 | [0257-binary-tree-paths](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0344-reverse-string) |
