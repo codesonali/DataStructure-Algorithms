@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/codesonali/DataStructure-Algorithms/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/codesonali/DataStructure-Algorithms/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/codesonali/DataStructure-Algorithms/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/codesonali/DataStructure-Algorithms/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/codesonali/DataStructure-Algorithms/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/codesonali/DataStructure-Algorithms/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/codesonali/DataStructure-Algorithms/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/codesonali/DataStructure-Algorithms/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -385,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0043-multiply-strings) |
 | [3360-stone-removal-game](https://github.com/codesonali/DataStructure-Algorithms/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/codesonali/DataStructure-Algorithms/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/codesonali/DataStructure-Algorithms/tree/master/3894-traffic-signal-color) |
 ## Combinatorics
 |  |
 | ------- |
