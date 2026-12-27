@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0409-longest-palindrome) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0560-subarray-sum-equals-k) |
+| [0645-set-mismatch](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0645-set-mismatch) |
 | [0992-subarrays-with-k-different-integers](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0992-subarrays-with-k-different-integers) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/codesonali/DataStructure-Algorithms/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2747-count-zero-request-servers](https://github.com/codesonali/DataStructure-Algorithms/tree/master/2747-count-zero-request-servers) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0560-subarray-sum-equals-k) |
 | [0561-array-partition](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0561-array-partition) |
 | [0643-maximum-average-subarray-i](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0643-maximum-average-subarray-i) |
+| [0645-set-mismatch](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0645-set-mismatch) |
 | [0992-subarrays-with-k-different-integers](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0992-subarrays-with-k-different-integers) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/codesonali/DataStructure-Algorithms/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/codesonali/DataStructure-Algorithms/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0561-array-partition](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0561-array-partition) |
+| [0645-set-mismatch](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0645-set-mismatch) |
 | [2747-count-zero-request-servers](https://github.com/codesonali/DataStructure-Algorithms/tree/master/2747-count-zero-request-servers) |
 | [3731-find-missing-elements](https://github.com/codesonali/DataStructure-Algorithms/tree/master/3731-find-missing-elements) |
 | [3842-toggle-light-bulbs](https://github.com/codesonali/DataStructure-Algorithms/tree/master/3842-toggle-light-bulbs) |
@@ -375,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0029-divide-two-integers) |
+| [0645-set-mismatch](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0645-set-mismatch) |
 ## Simulation
 |  |
 | ------- |
