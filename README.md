@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0057-insert-interval) |
 | [0066-plus-one](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0066-plus-one) |
+| [0078-subsets](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -248,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0078-subsets) |
 | [0257-binary-tree-paths](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0257-binary-tree-paths) |
 ## Binary Search Tree
 |  |
@@ -387,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0029-divide-two-integers) |
+| [0078-subsets](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0078-subsets) |
 | [0645-set-mismatch](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0645-set-mismatch) |
 ## Simulation
 |  |
