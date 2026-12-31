@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0072-edit-distance](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0072-edit-distance) |
 | [0257-binary-tree-paths](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0392-is-subsequence) |
 | [0409-longest-palindrome](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0409-longest-palindrome) |
 | [0678-valid-parenthesis-string](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0856-score-of-parentheses) |
@@ -282,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0053-maximum-subarray) |
 | [0072-edit-distance](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0072-edit-distance) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0392-is-subsequence](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0392-is-subsequence) |
 | [0435-non-overlapping-intervals](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0678-valid-parenthesis-string) |
 ## Linked List
@@ -308,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0344-reverse-string](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0349-intersection-of-two-arrays) |
+| [0392-is-subsequence](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0392-is-subsequence) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/codesonali/DataStructure-Algorithms/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/codesonali/DataStructure-Algorithms/tree/master/3884-first-matching-character-from-both-ends) |
 ## Database
