@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0043-multiply-strings) |
+| [0048-rotate-image](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0069-sqrtx) |
 | [0263-ugly-number](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0263-ugly-number) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0001-two-sum) |
 | [0016-3sum-closest](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0018-4sum) |
+| [0048-rotate-image](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0056-merge-intervals) |
@@ -361,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0048-rotate-image) |
 | [0200-number-of-islands](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0200-number-of-islands) |
 ## Graph Theory
 |  |
