@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0561-array-partition) |
 | [0643-maximum-average-subarray-i](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0645-set-mismatch) |
+| [0867-transpose-matrix](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0867-transpose-matrix) |
 | [0992-subarrays-with-k-different-integers](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0992-subarrays-with-k-different-integers) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/codesonali/DataStructure-Algorithms/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/codesonali/DataStructure-Algorithms/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -365,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0048-rotate-image) |
 | [0200-number-of-islands](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0200-number-of-islands) |
+| [0867-transpose-matrix](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0867-transpose-matrix) |
 ## Graph Theory
 |  |
 | ------- |
@@ -401,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0043-multiply-strings) |
+| [0867-transpose-matrix](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0867-transpose-matrix) |
 | [3360-stone-removal-game](https://github.com/codesonali/DataStructure-Algorithms/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/codesonali/DataStructure-Algorithms/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/codesonali/DataStructure-Algorithms/tree/master/3894-traffic-signal-color) |
