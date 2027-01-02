@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0209-minimum-size-subarray-sum) |
+| [0239-sliding-window-maximum](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0239-sliding-window-maximum) |
 | [0643-maximum-average-subarray-i](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0643-maximum-average-subarray-i) |
 | [0992-subarrays-with-k-different-integers](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0992-subarrays-with-k-different-integers) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/codesonali/DataStructure-Algorithms/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0217-contains-duplicate) |
 | [0228-summary-ranges](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0228-summary-ranges) |
 | [0229-majority-element-ii](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0229-majority-element-ii) |
+| [0239-sliding-window-maximum](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0239-sliding-window-maximum) |
 | [0303-range-sum-query-immutable](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0303-range-sum-query-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0349-intersection-of-two-arrays) |
 | [0435-non-overlapping-intervals](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0435-non-overlapping-intervals) |
@@ -443,4 +445,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0164-maximum-gap) |
+## Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0239-sliding-window-maximum) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/codesonali/DataStructure-Algorithms/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
